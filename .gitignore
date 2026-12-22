@@ -1,0 +1,10 @@
+# Godot generated cache
+.godot/
+build/
+*.tmp
+*.translation
+# Local test / capture saves
+tests/.test_save*
+# OS noise
+.DS_Store
+Thumbs.db

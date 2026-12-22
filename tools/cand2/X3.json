@@ -1,0 +1,131 @@
+[
+  {
+    "cols": 7,
+    "rows": 7,
+    "pieces": [
+      {
+        "x": 0,
+        "y": 3,
+        "type": "source",
+        "dir": 1,
+        "color": 7
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "type": "source",
+        "dir": 1,
+        "color": 7
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 4,
+        "y": 1,
+        "type": "mirror",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 1,
+        "y": 3,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 1,
+        "y": 4,
+        "type": "prism",
+        "start": 2,
+        "sol": 1
+      },
+      {
+        "x": 1,
+        "y": 0,
+        "type": "prism",
+        "start": 2,
+        "sol": 1
+      },
+      {
+        "x": 0,
+        "y": 4,
+        "type": "filter",
+        "color": 4
+      },
+      {
+        "x": 2,
+        "y": 4,
+        "type": "filter",
+        "color": 1
+      },
+      {
+        "x": 6,
+        "y": 4,
+        "type": "wall"
+      },
+      {
+        "x": 6,
+        "y": 6,
+        "type": "wall"
+      },
+      {
+        "x": 5,
+        "y": 4,
+        "type": "wall"
+      },
+      {
+        "x": 4,
+        "y": 3,
+        "type": "wall"
+      },
+      {
+        "x": 5,
+        "y": 3,
+        "type": "wall"
+      },
+      {
+        "x": 5,
+        "y": 1,
+        "type": "wall"
+      },
+      {
+        "x": 3,
+        "y": 3,
+        "type": "lantern",
+        "color": 2
+      },
+      {
+        "x": 6,
+        "y": 5,
+        "type": "lantern",
+        "color": 4
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "type": "lantern",
+        "color": 1
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "type": "lantern",
+        "color": 4
+      }
+    ],
+    "par": 8
+  }
+]

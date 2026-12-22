@@ -1,0 +1,208 @@
+[
+  {
+    "cols": 7,
+    "rows": 7,
+    "pieces": [
+      {
+        "x": 2,
+        "y": 0,
+        "type": "source",
+        "dir": 1,
+        "color": 7
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "type": "mirror",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 6,
+        "y": 1,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 3,
+        "y": 0,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 3,
+        "y": 2,
+        "type": "mirror",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 3,
+        "y": 1,
+        "type": "prism",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "type": "filter",
+        "color": 1
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "type": "wall"
+      },
+      {
+        "x": 3,
+        "y": 5,
+        "type": "wall"
+      },
+      {
+        "x": 4,
+        "y": 0,
+        "type": "wall"
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "type": "wall"
+      },
+      {
+        "x": 1,
+        "y": 6,
+        "type": "wall"
+      },
+      {
+        "x": 0,
+        "y": 2,
+        "type": "wall"
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "type": "lantern",
+        "color": 1
+      },
+      {
+        "x": 1,
+        "y": 1,
+        "type": "lantern",
+        "color": 4
+      },
+      {
+        "x": 6,
+        "y": 6,
+        "type": "lantern",
+        "color": 1
+      }
+    ],
+    "par": 6
+  },
+  {
+    "cols": 7,
+    "rows": 7,
+    "pieces": [
+      {
+        "x": 6,
+        "y": 2,
+        "type": "source",
+        "dir": 0,
+        "color": 7
+      },
+      {
+        "x": 2,
+        "y": 1,
+        "type": "mirror",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 5,
+        "y": 2,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 6,
+        "y": 1,
+        "type": "mirror",
+        "start": 0,
+        "sol": 1
+      },
+      {
+        "x": 1,
+        "y": 2,
+        "type": "mirror",
+        "start": 1,
+        "sol": 0
+      },
+      {
+        "x": 2,
+        "y": 2,
+        "type": "prism",
+        "start": 0,
+        "sol": 2
+      },
+      {
+        "x": 5,
+        "y": 3,
+        "type": "filter",
+        "color": 1
+      },
+      {
+        "x": 3,
+        "y": 6,
+        "type": "wall"
+      },
+      {
+        "x": 0,
+        "y": 3,
+        "type": "wall"
+      },
+      {
+        "x": 1,
+        "y": 6,
+        "type": "wall"
+      },
+      {
+        "x": 6,
+        "y": 0,
+        "type": "wall"
+      },
+      {
+        "x": 4,
+        "y": 4,
+        "type": "wall"
+      },
+      {
+        "x": 0,
+        "y": 1,
+        "type": "wall"
+      },
+      {
+        "x": 2,
+        "y": 6,
+        "type": "lantern",
+        "color": 1
+      },
+      {
+        "x": 1,
+        "y": 5,
+        "type": "lantern",
+        "color": 2
+      },
+      {
+        "x": 5,
+        "y": 6,
+        "type": "lantern",
+        "color": 1
+      }
+    ],
+    "par": 6
+  }
+]

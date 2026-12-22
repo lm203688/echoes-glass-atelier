@@ -1,0 +1,16 @@
+FOUND #1 try=36204 par=5 lanterns=[4, 2, 1] filters=[4] mir=3 pri=1 src=1
+FOUND #2 try=71673 par=5 lanterns=[2, 1, 2] filters=[2] mir=3 pri=1 src=1
+FOUND #3 try=87033 par=5 lanterns=[4, 2, 4] filters=[4] mir=3 pri=1 src=1
+FOUND #4 try=151377 par=5 lanterns=[2, 4, 1] filters=[1] mir=3 pri=1 src=1
+FOUND #5 try=198499 par=5 lanterns=[2, 4, 1] filters=[1] mir=3 pri=1 src=1
+FOUND #6 try=224849 par=5 lanterns=[1, 1, 4] filters=[1] mir=3 pri=1 src=1
+FOUND #7 try=272141 par=5 lanterns=[1, 2, 4] filters=[2] mir=3 pri=1 src=1
+FOUND #8 try=278484 par=5 lanterns=[2, 4, 1] filters=[1] mir=3 pri=1 src=1
+FOUND #9 try=354894 par=5 lanterns=[4, 1, 1] filters=[1] mir=3 pri=1 src=1
+FOUND #10 try=365559 par=5 lanterns=[2, 4, 4] filters=[4] mir=3 pri=1 src=1
+FOUND #11 try=399224 par=5 lanterns=[2, 4, 1] filters=[1] mir=3 pri=1 src=1
+FOUND #12 try=410521 par=5 lanterns=[2, 4, 2] filters=[2] mir=3 pri=1 src=1
+FOUND #13 try=437870 par=5 lanterns=[2, 2, 1] filters=[2] mir=3 pri=1 src=1
+FOUND #14 try=459878 par=5 lanterns=[2, 1, 2] filters=[2] mir=3 pri=1 src=1
+FOUND #15 try=460960 par=5 lanterns=[2, 1, 4] filters=[4] mir=3 pri=1 src=1
+stats tried=500000 solved_layouts=887 unique=15 kept=15

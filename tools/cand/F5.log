@@ -1,0 +1,4 @@
+FOUND #1 try=845681 par=6 lanterns=[2, 4, 4] filters=[1, 4] mir=4 pri=1 src=1
+FOUND #2 try=915460 par=6 lanterns=[2, 1, 4] filters=[2, 1] mir=4 pri=1 src=1
+FOUND #3 try=1198533 par=6 lanterns=[4, 2, 2] filters=[4, 2] mir=4 pri=1 src=1
+stats tried=1200000 solved_layouts=193 unique=3 kept=3

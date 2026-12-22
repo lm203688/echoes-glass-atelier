@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Support and FAQ for Echoes: The Glass Atelier — how mirrors, prisms, dye glass and lanterns work, stars, HINT, UNDO, RESET, Daily Window, Atelier Gallery, flawless seals, accessibility, save data and contact.">
+<title>Support · Echoes: The Glass Atelier</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  :root{--bg:#060a18;--panel:#101a38;--cream:#f7efe0;--gold:#ffd37a;--brass:#c7a56a;--brass-light:#f0d79d;--violet:#b891ff;--emerald:#41e0a6;--line:rgba(199,165,106,.34);--muted:#a8b2d0;--ink:#e8e5f4}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--brass-light);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  header{border-bottom:1px solid var(--line);background:rgba(6,10,24,.94);position:sticky;top:0;backdrop-filter:blur(10px)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:10px;color:var(--cream);font-weight:800;letter-spacing:.06em;font-size:14px}
+  .brand img{width:38px;height:38px;border-radius:10px;border:2px solid var(--brass)}
+  nav{display:flex;gap:16px;font-size:13px;font-weight:700;flex-wrap:wrap} nav a{color:var(--cream)}
+  main{padding:46px 0 62px} .kicker{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-light);margin:0 0 10px}
+  h1{font-size:clamp(34px,6vw,54px);line-height:1;letter-spacing:-.03em;margin:0 0 10px;color:var(--cream)}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 28px}
+  h2{font-size:24px;margin:34px 0 10px;color:var(--cream)} p,li{color:var(--ink)} li{margin:6px 0}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin-top:16px}
+  .card h3{font-size:18px;margin:0 0 6px;color:var(--cream)} .card p{margin:0;color:var(--ink);font-size:14.5px}
+  details{background:var(--panel);border:1px solid rgba(255,255,255,.09);border-radius:16px;padding:14px 18px;margin-top:10px}
+  summary{cursor:pointer;font-weight:700;font-size:15.5px;color:var(--cream)} details p{margin:10px 0 0;color:var(--ink);font-size:14.5px}
+  footer{background:#040713;color:var(--muted);padding:24px 0 40px;font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap} footer a{color:var(--cream)}
+  @media(max-width:620px){header .wrap{flex-wrap:wrap;gap:9px}.brand{font-size:12px;letter-spacing:.05em;gap:9px}.brand img{width:34px;height:34px;border-radius:9px}nav{width:100%;gap:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html"><img src="assets/icon.png" alt="Echoes: The Glass Atelier icon"><span>ECHOES · THE GLASS ATELIER</span></a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy</a></nav></div></header>
+<main class="wrap">
+  <p class="kicker">Support</p>
+  <h1>How can we help?</h1>
+  <p class="meta">Echoes: The Glass Atelier · iPhone &amp; iPad · English</p>
+
+  <h2>Quick start</h2>
+  <div class="card"><h3>1. Turn the mirrors</h3><p>Tap any round mirror to turn it 90°. Mirrors have two states, <strong>/</strong> and <strong>\</strong>, and bend a beam around a corner. Lead walls block light; empty panes let every beam pass, even two colours at once.</p></div>
+  <div class="card"><h3>2. Choose the prism’s straight colour</h3><p>A prism has three states. White light splits into <strong>ruby</strong>, <strong>emerald</strong> and <strong>sapphire</strong> in left / straight / right order. Tap the prism to cycle which colour travels straight through. A coloured beam passes through a prism unchanged.</p></div>
+  <div class="card"><h3>3. Cross dye glass and wake lanterns</h3><p>Dye glass recolours any beam that crosses it — ruby glass turns a sapphire beam red, for example. A lantern wakes only when its exact matching colour reaches it. Light every lantern in the window to restore it.</p></div>
+  <div class="card"><h3>4. Use HINT, UNDO and RESET freely</h3><p>HINT turns the next piece one step toward a valid window, highlights it and shows a short colour hint in a toast. UNDO takes back any move, including a hint. RESET returns the board to its starting arrangement and clears taps, but keeps the hints you have already spent. There is no timer and no fail state.</p></div>
+
+  <h2>Frequently asked questions</h2>
+  <details open><summary>Is the game timed? Can I get stuck?</summary><p>No. There is no timer, no lives and no fail screen. Every window was checked by an offline solver: it starts unsolved, has exactly one winning arrangement, and can always be solved from its starting layout. Use HINT at any time if you want a nudge.</p></details>
+  <details><summary>How are stars calculated?</summary><p><strong>Three stars:</strong> solve with no hints and at or under par. <strong>Two stars:</strong> any hint-free solve, or a hinted solve within par + 2 taps. <strong>One star:</strong> anything else. A hint therefore caps a window at two stars. Par is the true minimum number of taps from the starting layout, and your best star count is kept when you replay.</p></details>
+  <details><summary>How exactly does a prism work?</summary><p>A white beam entering a prism divides into three outgoing colours: one turns left, one travels straight and one turns right. The prism’s three states cycle which colour takes the straight path; the other two follow the side paths. A beam that is already ruby, emerald or sapphire is not split again — it travels straight through unchanged. Mirrors, dye panes and lanterns still affect each colour normally.</p></details>
+  <details><summary>How does dye glass work?</summary><p>A dye pane recolours every beam that crosses its cell to the pane’s own colour. For example, ruby dye turns a sapphire beam ruby. Late windows use two dye panes, sometimes on separate branches of one prism, so a single route can deliver several different colours.</p></details>
+  <details><summary>Why do some late windows have two lamps or a 7×7 grid?</summary><p>The second half of the campaign expands the room vocabulary. Chapters I–III use 5×5 and 6×6 rooms with one lamp and one prism. Chapters IV–VI begin at 6×6 and grow to 7×7, adding a second lamp, a second prism and two dye panes. The capstone window, <strong>The Master’s Window</strong>, uses all of them together with four lanterns.</p></details>
+  <details><summary>How many windows and chapters are there?</summary><p>Thirty-six windows across six chapters. Chapters I–III each have four windows: <strong>First Light</strong>, <strong>Colour Takes Wing</strong> and <strong>The Evening Window</strong>. Chapters IV–VI each have eight: <strong>The Prism Garden</strong>, <strong>The Dye Works</strong> and <strong>The Master’s Window</strong>. Each chapter opens with its own rose-window card and quote.</p></details>
+  <details><summary>What happens when I finish all thirty-six windows?</summary><p>Clearing Window 36 opens the ending screen, <strong>The atelier is awake.</strong> It reports windows restored, total stars and your Daily Window streak, plus the flawless seals you have earned. You can return to the title at any time, replay any restored window to improve its stars, and keep playing the Daily Window.</p></details>
+  <details><summary>What is the Atelier Gallery?</summary><p>Open <strong>ATELIER GALLERY</strong> from the Journey screen (or from the ending). Every restored window returns a jewel-toned stained-glass tile to its chapter grid; sealed and unlit tiles stay dark until their window is restored. Tap any restored tile to replay that window, or tap a sealed tile to see what is still needed.</p></details>
+  <details><summary>What are flawless chapter seals?</summary><p>Each chapter keeps a wax-seal style medal that unlocks only when <strong>every</strong> window in that chapter holds three stars. The Journey chapter card shows the seal and counts how many windows are already flawless. Earning the final three-star window of a chapter celebrates the seal in the result card, and all six seals appear on the ending screen.</p></details>
+  <details><summary>What is the Daily Window?</summary><p>One fresh arrangement chosen from windows 05–36 by your local date. Clearing it records today’s best stars once per calendar day and grows your consecutive-day streak; missing a day resets the streak to one. Replaying the same day can improve your stars but does not duplicate the record. It is computed entirely on device and works offline.</p></details>
+  <details><summary>Does the game save my progress?</summary><p>Yes. Progress is saved automatically after every restored window or daily solve and after every preference change in the app’s private sandboxed storage. The save holds completed windows and best stars, Daily Window history and streak, ending status and your four preferences. There is no account and no cloud sync; deleting the app deletes the save.</p></details>
+  <details><summary>Can I replay a finished window?</summary><p>Yes. Any restored window stays tappable on the Journey screen and in the Atelier Gallery so you can improve its star count. Replaying never lowers your best score and never removes a gallery tile or seal.</p></details>
+  <details><summary>What accessibility options are included?</summary><p>Settings includes <strong>Sound</strong>, <strong>Reduce Motion</strong> (stills drifting dust, light rays and glass rotation), <strong>High Contrast</strong> (deepens the night and strengthens pane edges) and <strong>Larger Text</strong> (increases interface copy by 15%). Lantern target bezels also repeat the colour cue alongside the lit state. Display and sound preferences are kept across launches and across Reset All Progress.</p></details>
+  <details><summary>Does the game need an internet connection?</summary><p>No. Echoes: The Glass Atelier is fully offline. All art, beam glow, rose windows, sound effects and the quiet ambient pad are generated on device, and progress is stored locally. It requests no system permissions and contains no third-party SDKs, ads or analytics.</p></details>
+  <details><summary>How do I reset my progress?</summary><p>Open <strong>SETTINGS</strong> from the title screen and tap <strong>RESET ALL PROGRESS</strong> twice to confirm (the first tap disarms automatically after three seconds). This clears all campaign windows and stars, gallery progress, flawless seals, Daily Window history, streak and ending status while keeping Sound, Reduce Motion, High Contrast and Larger Text exactly as you set them.</p></details>
+
+  <h2>Privacy and data</h2>
+  <p>We collect no data. See the <a href="privacy.html">Privacy Policy</a> for details on the local save file and the absence of analytics, ads and tracking.</p>
+
+  <h2>Contact support</h2>
+  <div class="card"><h3>Email us</h3><p>Found a bug or want to share feedback? Email <a href="mailto:lm203688@gmail.com">lm203688@gmail.com</a> and include your device model and iOS or iPadOS version if possible. We usually reply within a couple of days.</p></div>
+</main>
+<footer><div class="wrap"><span>© 2026 Lixing · Echoes: The Glass Atelier</span><span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>

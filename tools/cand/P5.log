@@ -1,0 +1,10 @@
+FOUND #1 try=42162 par=8 lanterns=[4, 4, 2, 1] filters=[] mir=4 pri=2 src=2
+FOUND #2 try=243404 par=8 lanterns=[4, 2, 1, 2] filters=[] mir=4 pri=2 src=2
+FOUND #3 try=261030 par=8 lanterns=[2, 1, 4, 2] filters=[] mir=4 pri=2 src=2
+FOUND #4 try=267870 par=8 lanterns=[4, 1, 2, 1] filters=[] mir=4 pri=2 src=2
+FOUND #5 try=342361 par=8 lanterns=[2, 1, 4, 4] filters=[] mir=4 pri=2 src=2
+FOUND #6 try=447756 par=8 lanterns=[4, 2, 2, 4] filters=[] mir=4 pri=2 src=2
+FOUND #7 try=493054 par=8 lanterns=[1, 1, 2, 4] filters=[] mir=4 pri=2 src=2
+FOUND #8 try=577532 par=8 lanterns=[4, 1, 4, 2] filters=[] mir=4 pri=2 src=2
+FOUND #9 try=633931 par=8 lanterns=[4, 2, 1, 4] filters=[] mir=4 pri=2 src=2
+stats tried=700000 solved_layouts=905 unique=9 kept=9

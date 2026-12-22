@@ -1,0 +1,19 @@
+FOUND #1 try=186 par=5 lanterns=[2, 4, 1] filters=[] mir=3 pri=1 src=1
+FOUND #2 try=619 par=5 lanterns=[2, 1, 4] filters=[] mir=3 pri=1 src=1
+FOUND #3 try=873 par=5 lanterns=[4, 2, 1] filters=[] mir=3 pri=1 src=1
+FOUND #4 try=3003 par=5 lanterns=[1, 4, 2] filters=[] mir=3 pri=1 src=1
+FOUND #5 try=6547 par=5 lanterns=[4, 1, 2] filters=[] mir=3 pri=1 src=1
+FOUND #6 try=14657 par=5 lanterns=[4, 2, 1] filters=[] mir=3 pri=1 src=1
+FOUND #7 try=16030 par=5 lanterns=[2, 1, 4] filters=[] mir=3 pri=1 src=1
+FOUND #8 try=21761 par=5 lanterns=[4, 1, 2] filters=[] mir=3 pri=1 src=1
+FOUND #9 try=21819 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #10 try=22526 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #11 try=25343 par=5 lanterns=[2, 1, 4] filters=[] mir=3 pri=1 src=1
+FOUND #12 try=26245 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #13 try=26641 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #14 try=28851 par=5 lanterns=[4, 2, 1] filters=[] mir=3 pri=1 src=1
+FOUND #15 try=29903 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #16 try=32718 par=5 lanterns=[4, 2, 1] filters=[] mir=3 pri=1 src=1
+FOUND #17 try=34358 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+FOUND #18 try=36540 par=5 lanterns=[1, 2, 4] filters=[] mir=3 pri=1 src=1
+stats tried=36541 solved_layouts=554 unique=18 kept=18

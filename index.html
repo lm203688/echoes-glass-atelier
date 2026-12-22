@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Echoes: The Glass Atelier — a midnight stained-glass light-bending puzzle for iPhone and iPad. Turn mirrors and three-state prisms, split white light into ruby, emerald and sapphire, cross dye glass, and wake all 36 windows across six chapters.">
+<title>Echoes: The Glass Atelier · A Stained-Glass Light Puzzle</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<style>
+  :root{--bg:#060a18;--bg2:#0d1733;--panel:#101a38;--panel2:#162348;--cream:#f7efe0;--gold:#ffd37a;--brass:#c7a56a;--brass-light:#f0d79d;--violet:#b891ff;--emerald:#41e0a6;--sapphire:#6495ff;--ruby:#ff5573;--amber:#f2b45e;--teal:#4ed1c7;--rose:#ff8fa3;--muted:#a8b2d0;--dim:#69769a;--line:rgba(199,165,106,.34);--ink:#e8e5f4}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:var(--brass-light);text-decoration:none} a:hover{text-decoration:underline}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  .top{background:rgba(6,10,24,.92);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6;backdrop-filter:blur(12px)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:12px;color:var(--cream);font-weight:800;letter-spacing:.08em;font-size:13.5px}
+  .brand img{width:44px;height:44px;border-radius:12px;display:block;border:2px solid var(--brass)}
+  .nav{display:flex;gap:18px;font-size:13.5px;font-weight:700;flex-wrap:wrap}
+  .nav a{color:var(--cream)} .nav a:hover{color:var(--gold);text-decoration:none}
+  .hero{padding:66px 0 64px;background:
+    radial-gradient(circle at 86% 10%,rgba(184,145,255,.24),transparent 34%),
+    radial-gradient(circle at 10% 74%,rgba(78,209,199,.13),transparent 40%),
+    radial-gradient(circle at 55% 18%,rgba(255,211,122,.12),transparent 38%),
+    linear-gradient(180deg,#050814 0%,#0e1734 62%,#141b43 100%)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:46px;align-items:center}
+  .kicker{font-size:12px;font-weight:800;letter-spacing:.2em;color:var(--brass-light);text-transform:uppercase;margin:0 0 14px}
+  h1{font-size:clamp(46px,7.8vw,86px);line-height:.92;margin:0 0 18px;font-weight:800;letter-spacing:-.045em;color:var(--cream)}
+  h1 .accent{display:block;color:var(--gold);font-size:.25em;letter-spacing:.13em;margin-top:18px;line-height:1.35}
+  .lede{font-size:23px;line-height:1.32;max-width:25em;margin:0 0 14px;font-weight:700;color:var(--cream)}
+  .body-copy{color:var(--ink);max-width:35em;margin:0 0 18px}
+  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+  .pills li{font-size:13px;font-weight:700;background:rgba(16,26,56,.92);border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:var(--cream)}
+  .status{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:700;background:rgba(16,26,56,.94);border:1px solid var(--line);border-left:5px solid var(--violet);border-radius:14px;padding:11px 15px;color:var(--cream)}
+  .hero-art{position:relative;padding:10px 0 0 10px}
+  .hero-art .phone{position:relative;max-width:360px;margin-left:auto;border-radius:38px;border:3px solid var(--brass);box-shadow:0 30px 68px rgba(0,0,0,.58),0 0 0 10px rgba(255,211,122,.10);overflow:hidden;background:#060a18}
+  .hero-art .phone img{width:100%;height:auto;display:block}
+  .seal{position:absolute;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#1a1424;box-shadow:0 8px 20px rgba(0,0,0,.45);border:3px solid var(--cream);text-align:center;line-height:1.12;background:var(--gold)}
+  .seal.s1{width:88px;height:88px;left:-8px;top:54px;transform:rotate(-9deg);font-size:10.5px}
+  .seal.s2{width:80px;height:80px;right:-16px;bottom:206px;transform:rotate(7deg);background:var(--violet);font-size:10px}
+  section{padding:64px 0}
+  .alt{background:#080f24;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(31px,5vw,48px);line-height:1.05;letter-spacing:-.03em;margin:0 0 12px;font-weight:800;color:var(--cream)}
+  h2 em{color:var(--gold);font-style:normal}
+  .sub{color:var(--muted);max-width:54em;margin:0 0 28px;font-size:17px}
+  .story-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:36px;align-items:start}
+  .story-copy p{color:var(--ink);margin:0 0 14px}
+  .quote{background:linear-gradient(155deg,#20295c,#0b122a);color:var(--cream);border-radius:20px;padding:24px 26px;font-size:19px;line-height:1.5;font-weight:700;box-shadow:0 18px 44px rgba(0,0,0,.4);border-left:7px solid var(--violet)}
+  .quote small{display:block;margin-top:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--brass-light);font-weight:800}
+  .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+  .step{background:linear-gradient(180deg,#131f46,#0d1631);border:1px solid var(--line);border-radius:22px;padding:22px 20px;box-shadow:0 10px 24px rgba(0,0,0,.32)}
+  .step .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--ruby);color:#fff4f4;font-weight:800;font-size:15px;margin-bottom:12px}
+  .step:nth-child(2) .n{background:var(--gold);color:#241b0c} .step:nth-child(3) .n{background:var(--emerald);color:#08231a}
+  .step h3{font-size:21px;line-height:1.2;margin:0 0 8px;color:var(--cream)}
+  .step p{font-size:14.5px;line-height:1.6;color:var(--ink);margin:0 0 10px}
+  .step ul{margin:0;padding-left:18px;color:var(--muted);font-size:13.5px;line-height:1.55}
+  .legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+  .legend div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13.5px;line-height:1.5;color:var(--ink)}
+  .legend strong{display:block;color:var(--brass-light);font-size:12px;letter-spacing:.12em;margin-bottom:3px}
+  .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 14px 30px rgba(0,0,0,.36)}
+  .gallery img{width:100%;height:auto;display:block}
+  .gallery figcaption{padding:10px 12px;font-size:12.5px;line-height:1.4;color:var(--muted);font-weight:700}
+  .features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:26px}
+  .feature{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-radius:18px;padding:20px 18px;border-top:5px solid var(--ruby)}
+  .feature:nth-child(2){border-top-color:var(--gold)} .feature:nth-child(3){border-top-color:var(--emerald)} .feature:nth-child(4){border-top-color:var(--sapphire)} .feature:nth-child(5){border-top-color:var(--violet)} .feature:nth-child(6){border-top-color:var(--teal)}
+  .feature h3{font-size:19px;line-height:1.25;margin:0 0 8px;color:var(--cream)}
+  .feature p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}
+  .chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+  .chapter{background:var(--panel);border:1px solid rgba(255,255,255,.08);border-top:5px solid var(--brass);border-radius:18px;padding:18px}
+  .chapter:nth-child(2){border-top-color:var(--violet)} .chapter:nth-child(3){border-top-color:var(--gold)} .chapter:nth-child(4){border-top-color:var(--amber)} .chapter:nth-child(5){border-top-color:var(--teal)} .chapter:nth-child(6){border-top-color:var(--rose)}
+  .chapter .num{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--muted)}
+  .chapter h3{font-size:21px;line-height:1.2;margin:2px 0 6px;color:var(--cream)}
+  .chapter p{font-size:13.5px;line-height:1.55;color:var(--muted);margin:0}
+  .chapter .count{display:inline-block;margin-top:10px;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--brass-light);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+  .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px}
+  .card h3{font-size:21px;line-height:1.25;margin:0 0 10px;color:var(--cream)}
+  .card ul{margin:0;padding-left:18px;color:var(--ink);font-size:14.5px;line-height:1.65}
+  .card li{margin:5px 0}
+  .cta{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#22190b;font-weight:800;border-radius:14px;padding:13px 18px;margin-top:14px}
+  .cta:hover{text-decoration:none;filter:brightness(1.06)}
+  footer{padding:38px 0 50px;border-top:1px solid var(--line);background:#040713;color:var(--muted)}
+  .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;font-size:13.5px}
+  .foot-links{display:flex;gap:18px;flex-wrap:wrap} .foot-links a{color:var(--cream)}
+  @media(max-width:900px){.hero-grid,.story-grid,.two{grid-template-columns:1fr}.steps,.features,.chapters{grid-template-columns:1fr 1fr}.legend{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:620px){.steps,.features,.chapters,.legend{grid-template-columns:1fr}.hero-art .phone{max-width:310px;margin:0 auto}}
+  @media(max-width:720px){.top .wrap{flex-wrap:wrap;gap:9px;padding-top:10px;padding-bottom:10px}.brand{font-size:12px;letter-spacing:.06em;gap:9px}.brand img{width:36px;height:36px;border-radius:9px}.nav{width:100%;flex-wrap:wrap;gap:5px 16px;font-size:12.5px}.nav a{white-space:nowrap}}
+</style>
+</head>
+<body id="top">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="assets/icon.png" alt="Echoes: The Glass Atelier icon"><span>ECHOES · THE GLASS ATELIER</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#how">How to play</a>
+      <a href="#gallery">Screens</a>
+      <a href="#chapters">Chapters</a>
+      <a href="#details">Details</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">A stained-glass light puzzle · iPhone &amp; iPad</p>
+        <h1>THE GLASS ATELIER<span class="accent">BEND THE LIGHT. WAKE THE GLASS.</span></h1>
+        <p class="lede">Thirty-six windows. Six chapters. One midnight atelier.</p>
+        <p class="body-copy">The old atelier has gone dark. In every leaded window a path of light is waiting: turn the mirrors, choose which colour a prism sends straight through, let dye glass recolour the beam, and wake every lantern with its true colour. Each window has exactly one true arrangement — no timer, no fail state, only the quiet click of glass finding its place.</p>
+        <ul class="pills">
+          <li>36 handcrafted windows</li><li>6 chapters</li><li>7×7 late rooms</li><li>Two lamps &amp; two prisms</li><li>Daily Window</li><li>Atelier Gallery</li><li>Flawless chapter seals</li><li>No timer · No fail</li>
+        </ul>
+        <span class="status">One-time purchase · No ads · No IAP · Fully offline</span>
+      </div>
+      <div class="hero-art">
+        <div class="phone"><img src="store/iphone-01.png" alt="Echoes: The Glass Atelier App Store title frame"></div>
+        <div class="seal s1">36<br>WINDOWS</div>
+        <div class="seal s2">6<br>SEALS</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <p class="kicker">How to play</p>
+      <h2>TURN THE GLASS. <em>SPLIT THE LIGHT.</em></h2>
+      <p class="sub">A pure light-bending puzzle with four simple pieces. Every beam updates in real time, and every window can be solved from its starting arrangement by logic alone.</p>
+      <div class="steps">
+        <div class="step"><span class="n">1</span><h3>Turn the mirrors</h3><p>Tap a round mirror to turn it 90°. A silver slash reflects a beam around the corner; lead walls block it and empty panes let it pass.</p><ul><li>Mirrors have two states: / and \.</li><li>Early windows teach one beam and one corner.</li></ul></div>
+        <div class="step"><span class="n">2</span><h3>Split the white light</h3><p>Tap a prism to cycle which colour travels straight through. White light divides into ruby, emerald and sapphire in left / straight / right order; coloured light passes through unchanged.</p><ul><li>Prisms have three states.</li><li>Late rooms add a second lamp and a second prism.</li></ul></div>
+        <div class="step"><span class="n">3</span><h3>Dye and wake</h3><p>Dye panes recolour any beam that crosses them. A lantern wakes only when its exact colour reaches it. Light every lantern to restore the window.</p><ul><li>Use HINT, UNDO and RESET freely — there is no fail state.</li><li>No hints and at or under par earns three stars.</li></ul></div>
+      </div>
+      <div class="legend">
+        <div><strong>MIRROR</strong>Two states. Bends a beam 90° around the room.</div>
+        <div><strong>PRISM</strong>Three states. Splits white light into ruby, emerald and sapphire.</div>
+        <div><strong>DYE GLASS</strong>Recolours any beam that crosses it — late windows use two.</div>
+        <div><strong>LANTERN</strong>Wakes only when the exact matching colour arrives.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="story">
+    <div class="wrap story-grid">
+      <div class="story-copy">
+        <p class="kicker">The atelier</p>
+        <h2>A QUIET ROOM. <em>SIX WINDOWS OF STORY.</em></h2>
+        <p>The atelier was once a place of colour: rose windows breathing light across the floor at dawn. Now the glass is dark and the lanterns are cold. You inherit the key, one small pane at a time.</p>
+        <p>Across six chapters — <strong>First Light</strong>, <strong>Colour Takes Wing</strong>, <strong>The Evening Window</strong>, <strong>The Prism Garden</strong>, <strong>The Dye Works</strong> and <strong>The Master's Window</strong> — the rooms grow from a single beam and a single mirror into 7×7 spaces with two lamps, two prisms and two dye panes. The capstone window gathers every colour at once.</p>
+        <p>Every restored window returns a jewel-toned pane to the <strong>Atelier Gallery</strong>. Bring all windows in a chapter to three stars to seal it as flawless. A fresh <strong>Daily Window</strong> waits each local day, and the whole atelier lives on your device with no account and no connection.</p>
+        <p>Finish all thirty-six windows to wake the rose window and reach the ending — <strong>The atelier is awake.</strong></p>
+      </div>
+      <div class="quote">“Every window hides one path for light. Turn the glass until the whole room remembers colour.”<small>— The Glass Atelier</small></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <p class="kicker">From the App Store gallery</p>
+      <h2>EVERY WINDOW, <em>A PANE OF LIGHT.</em></h2>
+      <p class="sub">Midnight navy, brass lead and jewel glass. Hand-drawn rose windows, layered beam glow and stained-glass room tiles, built for iPhone and iPad at every screen size.</p>
+      <div class="gallery">
+        <figure><img src="store/iphone-01.png" alt="Echoes: The Glass Atelier title screen"><figcaption>Bend the light. Wake the glass.</figcaption></figure>
+        <figure><img src="store/iphone-02.png" alt="Journey with six chapters and 36 windows"><figcaption>Six chapters. Thirty-six windows.</figcaption></figure>
+        <figure><img src="store/iphone-03.png" alt="Atelier Gallery collection of stained-glass window tiles"><figcaption>Every window, a pane of light.</figcaption></figure>
+        <figure><img src="store/iphone-04.png" alt="Prism splitting white light through dye glass"><figcaption>Split white light into jewels.</figcaption></figure>
+        <figure><img src="store/iphone-05.png" alt="Finale 7x7 window with every lantern awake"><figcaption>Every lantern awake.</figcaption></figure>
+        <figure><img src="store/iphone-06.png" alt="Three-star result and flawless chapter seal"><figcaption>Three stars. Not a ray wasted.</figcaption></figure>
+        <figure><img src="store/iphone-07.png" alt="Daily Window puzzle board"><figcaption>A new window every day.</figcaption></figure>
+        <figure><img src="store/iphone-08.png" alt="Ending with rose window, 36 windows, 108 stars and six seals"><figcaption>The atelier is awake.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <p class="kicker">The campaign</p>
+      <h2>THREE TEACHING CHAPTERS. <em>THREE MASTER CHAPTERS.</em></h2>
+      <p class="sub">The first twelve windows teach one clean idea at a time. The next twenty-four double the length of each chapter and open up larger rooms, second lamps, second prisms and two-pane dye work.</p>
+      <div class="chapters">
+        <div class="chapter"><div class="num">CHAPTER I</div><h3>First Light</h3><p>A single beam finds its way through mirrors and corners.</p><span class="count">4 WINDOWS</span></div>
+        <div class="chapter"><div class="num">CHAPTER II</div><h3>Colour Takes Wing</h3><p>The first prism breaks white light into three promises.</p><span class="count">4 WINDOWS</span></div>
+        <div class="chapter"><div class="num">CHAPTER III</div><h3>The Evening Window</h3><p>Lead, dye and shadow hold the whole picture together.</p><span class="count">4 WINDOWS</span></div>
+        <div class="chapter"><div class="num">CHAPTER IV</div><h3>The Prism Garden</h3><p>7×7 rooms, folded routes and the first two-lamp garden.</p><span class="count">8 WINDOWS</span></div>
+        <div class="chapter"><div class="num">CHAPTER V</div><h3>The Dye Works</h3><p>Dye panes become the puzzle: two vats, three colours, one beam.</p><span class="count">8 WINDOWS</span></div>
+        <div class="chapter"><div class="num">CHAPTER VI</div><h3>The Master's Window</h3><p>Two lamps, two prisms, two dyes and the capstone rose.</p><span class="count">8 WINDOWS</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="details">
+    <div class="wrap">
+      <p class="kicker">Why it stays with you</p>
+      <h2>CALM TO PLAY. <em>HARD TO PUT DOWN.</em></h2>
+      <div class="features">
+        <div class="feature"><h3>One true arrangement</h3><p>Every window is solver-verified to have exactly one winning configuration, and par is the true minimum number of taps — no padding, no guesswork.</p></div>
+        <div class="feature"><h3>Three-star mastery</h3><p>Clean solves earn three stars. Replay any restored window to improve it; each chapter keeps a visible flawless seal for every window at three stars.</p></div>
+        <div class="feature"><h3>Atelier Gallery</h3><p>Restored windows become collectible stained-glass panes. Locked tiles wait as dark silhouettes until you bring their light back.</p></div>
+        <div class="feature"><h3>Daily Window</h3><p>A fresh arrangement of an older window every local day, drawn offline from windows 05–36. Restore it once a day to grow your morning streak.</p></div>
+        <div class="feature"><h3>Built for every eye</h3><p>Larger Text, High Contrast, Reduce Motion and sound toggles are one tap away. Lanterns repeat their colour with a target bezel and clear lit state.</p></div>
+        <div class="feature"><h3>Fully offline, paid once</h3><p>No account, no analytics, no ads, no in-app purchases, no network permission. Your progress lives only in a small local save file.</p></div>
+      </div>
+      <div class="two">
+        <div class="card">
+          <h3>What is inside</h3>
+          <ul>
+            <li><strong>36 windows across 6 chapters</strong>, from 5×5 first steps to 7×7 master rooms.</li>
+            <li><strong>Three-state prisms</strong>, true dye panes, lead walls and colour-matched lanterns.</li>
+            <li><strong>Daily Window</strong>, morning streak and best daily stars.</li>
+            <li><strong>Atelier Gallery and six flawless seals</strong> for the mastery chase.</li>
+            <li><strong>15+ deterministic screenshots</strong>, 1,000+ automated checks and a 1024 px app icon.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Private by design</h3>
+          <ul>
+            <li>No network access and no third-party SDKs.</li>
+            <li>No account, email, location, contacts or tracking.</li>
+            <li>Local save only: completed windows and stars, daily history, preferences.</li>
+            <li>App Store privacy label: <strong>Data Not Collected</strong>.</li>
+            <li>iPhone and iPad · iOS 16 or later · English interface.</li>
+          </ul>
+          <a class="cta" href="support.html">Read the field guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <span>© 2026 Lixing · Echoes: The Glass Atelier</span>
+    <span class="foot-links"><a href="#top">Top</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></span>
+  </div>
+</footer>
+</body>
+</html>
